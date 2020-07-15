@@ -1,4 +1,3 @@
-Welcome to the Projeto-ED wiki!
 Inserir:
 A primeira coisa a fazer antes de inserir, é verificar se o primeiro pacote está vazio, se ele estiver as primeiras inserções serão feitas nele.
 As inserções devem ser feitas em memória, o primeiro passo caso o primeiro pacote não esteja vazio, é achar o pacote em que a inserção vai ser feita, percorrendo o arquivo comparando a chave do ultimo elemento de cada pacote com a chave do elemento a ser inserido(isso também pode ser usado na função de busca).
